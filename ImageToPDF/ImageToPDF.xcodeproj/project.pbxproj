@@ -7,25 +7,25 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		93000001 /* ImageToPDFApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93000000 /* ImageToPDFApp.swift */; };
-		93000003 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93000002 /* ContentView.swift */; };
-		93000005 /* PDFGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93000004 /* PDFGenerator.swift */; };
-		93000007 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 93000006 /* Preview Assets.xcassets */; };
-		93000009 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 93000008 /* Assets.xcassets */; };
+		10000001 /* ImageToPDFApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10000000 /* ImageToPDFApp.swift */; };
+		10000003 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10000002 /* ContentView.swift */; };
+		10000005 /* PDFGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10000004 /* PDFGenerator.swift */; };
+		10000007 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 10000006 /* Preview Assets.xcassets */; };
+		10000009 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 10000008 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		93000000 /* ImageToPDFApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageToPDFApp.swift; sourceTree = "<group>"; };
-		93000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		93000004 /* PDFGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFGenerator.swift; sourceTree = "<group>"; };
-		93000006 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		93000008 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		9300000B /* ImageToPDF.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImageToPDF.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		9300000E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		10000000 /* ImageToPDFApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageToPDFApp.swift; sourceTree = "<group>"; };
+		10000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		10000004 /* PDFGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFGenerator.swift; sourceTree = "<group>"; };
+		10000006 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		10000008 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		10000011 /* ImageToPDF.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImageToPDF.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		10000014 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		9300000A /* Frameworks */ = {
+		10000010 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -35,53 +35,53 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		9300000C /* Products */ = {
+		10000012 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				9300000B /* ImageToPDF.app */,
+				10000011 /* ImageToPDF.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		93000010 /* ImageToPDF */ = {
+		10000016 /* ImageToPDF */ = {
 			isa = PBXGroup;
 			children = (
-				93000000 /* ImageToPDFApp.swift */,
-				93000002 /* ContentView.swift */,
-				93000004 /* PDFGenerator.swift */,
-				93000008 /* Assets.xcassets */,
-				9300000E /* Info.plist */,
-				9300000F /* Preview Content */,
+				10000000 /* ImageToPDFApp.swift */,
+				10000002 /* ContentView.swift */,
+				10000004 /* PDFGenerator.swift */,
+				10000008 /* Assets.xcassets */,
+				10000014 /* Info.plist */,
+				10000015 /* Preview Content */,
 			);
 			path = ImageToPDF;
 			sourceTree = "<group>";
 		};
-		9300000F /* Preview Content */ = {
+		10000015 /* Preview Content */ = {
 			isa = PBXGroup;
 			children = (
-				93000006 /* Preview Assets.xcassets */,
+				10000006 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
 			sourceTree = "<group>";
 		};
-		93FFFFFE /* = */ = {
+		10000013 /* = */ = {
 			isa = PBXGroup;
 			children = (
-				93000010 /* ImageToPDF */,
-				9300000C /* Products */,
+				10000016 /* ImageToPDF */,
+				10000012 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		9300000D /* ImageToPDF */ = {
+		1000000D /* ImageToPDF */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 93000011 /* Build configuration list for PBXNativeTarget "ImageToPDF" */;
+			buildConfigurationList = 10000021 /* Build configuration list for PBXNativeTarget "ImageToPDF" */;
 			buildPhases = (
-				93000013 /* Sources */,
-				9300000A /* Frameworks */,
-				93000014 /* Resources */,
+				10000019 /* Sources */,
+				10000010 /* Frameworks */,
+				10000020 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -89,25 +89,25 @@
 			);
 			name = ImageToPDF;
 			productName = ImageToPDF;
-			productReference = 9300000B /* ImageToPDF.app */;
+			productReference = 10000011 /* ImageToPDF.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		93FFFFFF /* Project object */ = {
+		1000000E /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1500;
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
-					9300000D = {
+					1000000D = {
 						CreatedOnToolsVersion = 15.0;
 					};
 				};
 			};
-			buildConfigurationList = 93FFFFFC /* Build configuration list for PBXProject "ImageToPDF" */;
+			buildConfigurationList = 1000001E /* Build configuration list for PBXProject "ImageToPDF" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -116,43 +116,43 @@
 				"zh-Hans",
 				Base,
 			);
-			mainGroup = 93FFFFFE /* = */;
-			productRefGroup = 9300000C /* Products */;
+			mainGroup = 10000013 /* = */;
+			productRefGroup = 10000012 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				9300000D /* ImageToPDF */,
+				1000000D /* ImageToPDF */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		93000014 /* Resources */ = {
+		10000020 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				93000009 /* Assets.xcassets in Resources */,
-				93000007 /* Preview Assets.xcassets in Resources */,
+				10000009 /* Assets.xcassets in Resources */,
+				10000007 /* Preview Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		93000013 /* Sources */ = {
+		10000019 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				93000005 /* PDFGenerator.swift in Sources */,
-				93000003 /* ContentView.swift in Sources */,
-				93000001 /* ImageToPDFApp.swift in Sources */,
+				10000005 /* PDFGenerator.swift in Sources */,
+				10000003 /* ContentView.swift in Sources */,
+				10000001 /* ImageToPDFApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		93FFFFFD /* Debug */ = {
+		1000001F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -215,7 +215,7 @@
 			};
 			name = Debug;
 		};
-		93FFFFFB /* Release */ = {
+		10000020 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -271,7 +271,7 @@
 			};
 			name = Release;
 		};
-		93000012 /* Debug */ = {
+		10000022 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -298,7 +298,7 @@
 			};
 			name = Debug;
 		};
-		93000013 /* Release */ = {
+		10000023 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -328,25 +328,25 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		93FFFFFC /* Build configuration list for PBXProject "ImageToPDF" */ = {
+		1000001E /* Build configuration list for PBXProject "ImageToPDF" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				93FFFFFD /* Debug */,
-				93FFFFFB /* Release */,
+				1000001F /* Debug */,
+				10000020 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		93000011 /* Build configuration list for PBXNativeTarget "ImageToPDF" */ = {
+		10000021 /* Build configuration list for PBXNativeTarget "ImageToPDF" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				93000012 /* Debug */,
-				93000013 /* Release */,
+				10000022 /* Debug */,
+				10000023 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 93FFFFFF /* Project object */;
+	rootObject = 1000000E /* Project object */;
 }
